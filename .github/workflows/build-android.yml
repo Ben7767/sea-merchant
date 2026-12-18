@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        game: [sea-merchant-2]
+        game: [sea-merchant-2, sea-merchant-3d]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
